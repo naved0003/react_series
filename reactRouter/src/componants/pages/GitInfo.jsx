@@ -21,7 +21,6 @@ const GitInfo = () => {
             </div>
             <div className='flex flex-col gap-3 text-3xl'>
                 <span>Name: {data.name}</span>
-                <span>Followers: {data.followers}</span>
                 <span>visit github Profile:- {data.html_url}</span>
             </div>
         </div>
